@@ -6,5 +6,6 @@
 
 ==== heading 1 
 
-mailid raul.chettri@gmail.com
+mailid <raul.chettri@gmail.com>
+:icons: font
 
