@@ -20,6 +20,9 @@ then icon:twitter[role=aqua]
 * point 1 
 * point 2
 [source,ruby]
-------
+
 puts "Hello, World!"
-----
+
+
+
+(e.g., icon:fire[]) and UI elements (e.g., btn:[Save])
