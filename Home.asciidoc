@@ -71,6 +71,7 @@ See <<heading 2>>.
 :next_section: creating-pages
 
 .Grocery list
+.Vegetable list
 * Milk
 * Eggs
 * Bread
