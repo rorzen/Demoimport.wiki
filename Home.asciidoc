@@ -34,3 +34,6 @@ puts "Hello, World!"
 _italic_
 
 ``m``onospace
+
+link:user-guide.html[user guide]
+xref:user-guide.adoc[user guide]
