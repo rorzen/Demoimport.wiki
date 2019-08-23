@@ -51,7 +51,7 @@ See <<heading 2>>.
 ** navel
 * bananas
 
-. first
+. [[step-9]]first
 . second
 . third
 
