@@ -63,6 +63,9 @@ See <<heading 2>>.
 = Writing posts
 
 :awestruct-layout: base
+
 :showtitle:
+
 :prev_section: defining-frontmatter
+
 :next_section: creating-pages
