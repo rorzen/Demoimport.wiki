@@ -35,5 +35,6 @@ _italic_
 
 ``m``onospace
 
-link:user-guide.html[user guide]
-xref:user-guide.adoc[user guide]
+link:SUMMARY[user guide]
+
+xref:SUMMARY[user guide2]
