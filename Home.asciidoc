@@ -30,3 +30,6 @@ puts "Hello, World!"
 **bold**
 
 **b**old
+
+_italic_
+
