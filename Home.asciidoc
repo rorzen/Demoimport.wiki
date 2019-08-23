@@ -50,3 +50,11 @@ See <<heading 2>>.
 ** temple
 ** navel
 * bananas
+
+. first
+. second
+. third
+
+. hello
+. yes
+. how
