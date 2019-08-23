@@ -38,3 +38,8 @@ _italic_
 xref:SUMMARY[user guide]
 
 xref:SUMMARY[user guide2]
+
+
+See <<_heading 2>>.
+
+== heading 2
