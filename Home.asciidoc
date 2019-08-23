@@ -69,3 +69,8 @@ See <<heading 2>>.
 :prev_section: defining-frontmatter
 
 :next_section: creating-pages
+
+.Grocery list
+* Milk
+* Eggs
+* Bread
