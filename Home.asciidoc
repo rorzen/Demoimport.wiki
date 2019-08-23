@@ -40,6 +40,5 @@ xref:SUMMARY[user guide]
 xref:SUMMARY[user guide2]
 
 
-See <<_heading 2>>.
+See <<heading 2>>.
 
-== heading 2
