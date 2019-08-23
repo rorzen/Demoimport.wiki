@@ -43,4 +43,6 @@ xref:SUMMARY[user guide2]
 See <<heading 2>>.
 
 . [[step-1]]Download the software
+. [[step-2]]Install the software
+
 
