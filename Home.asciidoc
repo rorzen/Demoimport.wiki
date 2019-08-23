@@ -12,3 +12,14 @@ mailid <raul.chettri@gmail.com>
 
 https://asciidoctor.org/docs/user-manual/[mNUl]
 
+[TIP]
+Hello.footnote: [no mtter wgat]
+then icon:twitter[role=aqua]
+
+[square]
+* point 1 
+* point 2
+[source,ruby]
+------
+puts "Hello, World!"
+----
