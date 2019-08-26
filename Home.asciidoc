@@ -110,3 +110,12 @@ Other inline quoted text: (1) role
 == Section Two
 
 == Section Three
+
+**** 
+Discrete headings are useful for making headings inside of other blocks, like this sidebar.
+
+[discrete] 
+== Discrete Heading 
+
+Discrete headings can be used where sections are not permitted.
+****
