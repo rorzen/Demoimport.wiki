@@ -91,3 +91,22 @@ Other inline quoted text: (1) role
 |===
 | Cell A | Cell B
 |===
+
+
+= Document Title
+
+:sectnums!:
+
+== Colophon Section
+
+== Another Colophon Section
+
+== Last Colophon Section
+
+:sectnums:
+
+== Section One
+
+== Section Two
+
+== Section Three
