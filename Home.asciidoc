@@ -1,4 +1,3 @@
----->
 = Welcome to the Demoimport wiki!
 
 == heading 2
@@ -76,4 +75,13 @@ See <<heading 2>>.
 * Milk
 * Eggs
 * Bread
---->
+
+*2016*&mdash;
+
+icon: (1) size
+
+image: and image:: (1) alt text, (2) width, (3) height
+
+Delimited blocks: (1) block name (aka style)
+
+Other inline quoted text: (1) role
