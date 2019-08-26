@@ -85,3 +85,9 @@ image: and image:: (1) alt text, (2) width, (3) height
 Delimited blocks: (1) block name (aka style)
 
 Other inline quoted text: (1) role
+
+
+[%header%footer%autowidth]
+|===
+| Cell A | Cell B
+|===
