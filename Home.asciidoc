@@ -133,5 +133,12 @@ Do werewolves believe in [small]#small print#?
 * parent list item
 ** child list item
 
++
+paragraph attached to parent list item
 
+
+* parent list item
+*** child list item
+
++
 paragraph attached to parent list item
