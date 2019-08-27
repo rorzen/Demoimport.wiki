@@ -1,6 +1,6 @@
 = My book
 
-include::chapter01.adoc[SUMMARY]
+include::SUMMARY[SUMMARY]
 
 include::chapter02.adoc[]
 
