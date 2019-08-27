@@ -127,3 +127,5 @@ Discrete headings can be used where sections are not permitted.
 '60s
 
 Werewolves are #allergic to cinnamon#
+
+Do werewolves believe in [small]#small print#?
