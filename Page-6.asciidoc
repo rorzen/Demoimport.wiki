@@ -28,6 +28,10 @@
 |Cell in column 3, row 2
 |===
 
+
+grid=rows
+
+
 [grid=rows]
 |===
 |Name of Column 1 |Name of Column 2 |Name of Column 3
