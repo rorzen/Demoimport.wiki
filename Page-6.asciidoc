@@ -3,7 +3,7 @@
 ### hello6
 
 
-[cols=2*,options="header"]
+[cols="100,30"]
 |===
 |Name of Column 1
 |Name of Column 2
@@ -13,4 +13,30 @@
 
 |Cell in column 1, row 2
 |Cell in column 2, row 2
+|===
+
+[width=95%]
+|===
+|Name of Column 1 |Name of Column 2 |Name of Column 3
+
+|Cell in column 1, row 1
+|Cell in column 2, row 1
+|Cell in column 3, row 1
+
+|Cell in column 1, row 2
+|Cell in column 2, row 2
+|Cell in column 3, row 2
+|===
+
+[grid=rows]
+|===
+|Name of Column 1 |Name of Column 2 |Name of Column 3
+
+|Cell in column 1, row 1
+|Cell in column 2, row 1
+|Cell in column 3, row 1
+
+|Cell in column 1, row 2
+|Cell in column 2, row 2
+|Cell in column 3, row 2
 |===
