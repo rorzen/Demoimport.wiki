@@ -27,7 +27,14 @@ on little cat feet.
 
 
 
-stem:[sqrt(4) = 2]   
+
+
+
+
+
+
+stem:[sqrt(4) = 2]
+   
 
 Water (stem:[H_2O]) is a critical component.
 
