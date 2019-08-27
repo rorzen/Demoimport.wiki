@@ -6,7 +6,6 @@
 * [ ] not checked
 *     normal list item
 
-[loweralpha]
 . Step four
 . Step five
 . Step six
