@@ -98,3 +98,9 @@ AsciiDoc was first released in Nov 2002 by Stuart Rackham.
 It was designed from the start to be a shorthand syntax
 for producing professional documents like DocBook and LaTeX.
 ****
+
+
+
+.After landing the cloaked Klingon bird of prey in Golden Gate park: 
+[quote, Captain James T. Kirk, Star Trek IV: The Voyage Home]     
+Everybody remember where we parked.
