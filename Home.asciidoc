@@ -129,3 +129,9 @@ Discrete headings can be used where sections are not permitted.
 Werewolves are #allergic to cinnamon#
 
 Do werewolves believe in [small]#small print#?
+
+* parent list item
+** child list item
+
++
+paragraph attached to parent list item
