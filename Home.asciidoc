@@ -138,7 +138,7 @@ paragraph attached to parent list item
 
 
 * parent list item
-*** child list item
+** child list item
 
-+
+++
 paragraph attached to parent list item
