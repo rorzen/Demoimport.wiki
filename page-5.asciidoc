@@ -84,3 +84,6 @@ line of code  ;; <3>
 <1> A callout behind a line comment for C-style languages.
 <2> A callout behind a line comment for Ruby, Python, Perl, etc.
 <3> A callout behind a line comment for Clojure
+
+
+icon:heart[size=2x]
