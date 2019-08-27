@@ -41,3 +41,7 @@ Water (stem:[H_2O]) is a critical component.
 
 
 A matrix can be written as stem:[[[a,b\],[c,d\]\]((n),(k))].
+
+
+
+latexmath:[C = \alpha + \beta Y^{\gamma} + \epsilon]
