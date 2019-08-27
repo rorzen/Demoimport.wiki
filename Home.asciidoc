@@ -12,6 +12,8 @@ mailid <raul.chettri@gmail.com>
 
 https://asciidoctor.org/docs/user-manual/[mNUl]
 
+Werewolves are #allergic to cinnamon#
+
 [TIP]
 Hello.footnote: [no mtter wgat]
 then icon:twitter[role=aqua]
