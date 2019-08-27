@@ -45,8 +45,9 @@
 |Cell in column 2, row 2
 |===
 
+'''
 
-[caption="Table A. "]
+[caption="Table 1. "]
 .A formal table
 |===
 |Name of Column 1 |Name of Column 2
