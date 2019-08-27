@@ -13,8 +13,14 @@ ____
 
 
 
+
+
 [, James Baldwin]
 ""
 Not everything that is faced can be changed.
 But nothing can be changed until it is faced.
 ""
+
+[verse, Carl Sandburg, two lines from the poem Fog]
+The fog comes
+on little cat feet.
