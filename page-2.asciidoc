@@ -50,5 +50,5 @@ HEADER 1|HEADER 2
 | Cell in column 1, row 2 | Cell in column 2, row 2
 
 | Cell in column 1, row 3 | Cell in column 2, row 3
-|TABLE IS BRILLIANT|
+3+|Content in a single cell that spans columns 1, 2, and 3
 |=== 
