@@ -1,0 +1,4 @@
+.admonitionblock td.icon .icon-note::before {
+  content: "\f24a";
+  color:black;
+}
