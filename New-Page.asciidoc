@@ -46,3 +46,10 @@ require 'sinatra'
 ----
 public void setAttributes(Attributes attributes) {
     this.options.put(ATTRIBUTES, attributes.map());
+
+
+
+[source,ruby]
+----
+include::app.rb[]
+----
