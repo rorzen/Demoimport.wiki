@@ -1,6 +1,6 @@
 = The Dangerous and Thrilling Documentation Chronicles
 Kismet Chameleon
-:toc: macro
+:toc:
 
 This journey begins on a bleary...
 
