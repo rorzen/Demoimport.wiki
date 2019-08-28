@@ -6,13 +6,17 @@ ORDERED_LIST_KEYWORDS = {
    #'lowergreek' => 'a'
    #'arabic'     => '1'
    #'decimal'    => '1'
-}
-----
 
-[loweralpha]
+
+[#'lowergreek']
 . step 1
-. step 2
-. step 3
-. step 4
-. step 5
-. step 6
+
+
+----
+line of code  // <1>
+line of code  # <2>
+line of code  ;; <3>
+----
+<1> A callout behind a line comment for C-style languages.
+<2> A callout behind a line comment for Ruby, Python, Perl, etc.
+<3> A callout behind a line comment for Clojure.
