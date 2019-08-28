@@ -31,3 +31,7 @@ You can override the global source language by specifying a source language on t
 
 [source,ruby]
 require 'sinatra'
+
+
+public void setAttributes(Attributes attributes) {
+    this.options.put(ATTRIBUTES, attributes.map());
