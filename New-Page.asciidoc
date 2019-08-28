@@ -2,3 +2,7 @@
   content: "\f24a";
   color:black;
 }
+
+<div class="paragraph">
+<p><span class="image"><img src="./images/icons/tags.png" alt="tags"></span> ruby, asciidoctor</p>
+</div>
